@@ -1,0 +1,12 @@
+{
+  "slug": "writing-plans",
+  "category": "programming",
+  "note": "把需求拆成可执行的分步实施计划",
+  "description": "Use when you have a spec or requirements for a multi-step task, before touching code",
+  "origin_repo": "obra/superpowers",
+  "origin_url": "https://github.com/obra/superpowers/tree/main/skills/writing-plans",
+  "license": "MIT",
+  "holder": "Jesse Vincent",
+  "path": "skills/writing-plans",
+  "digest": "c2647b5bf067be353a893e5a39a632cbbeb7ad81e61fa5ae227ece5490029073"
+}

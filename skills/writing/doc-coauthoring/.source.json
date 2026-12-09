@@ -1,0 +1,12 @@
+{
+  "slug": "doc-coauthoring",
+  "category": "writing",
+  "note": "与 AI 协同迭代写作长文档的方法论",
+  "description": "Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users efficiently transfer context, refine content through iteration, and verify the doc works for readers. Trigger when user mentions writing docs, creating proposals, drafting specs, or similar documentation tasks.",
+  "origin_repo": "anthropics/skills",
+  "origin_url": "https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring",
+  "license": "Apache-2.0",
+  "holder": "Anthropic",
+  "path": "skills/doc-coauthoring",
+  "digest": "b964e4c3ffe13f66f76dd7919073e60c7aec622cd8a8363bb36323188100cf8e"
+}

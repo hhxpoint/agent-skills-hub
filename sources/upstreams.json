@@ -1,0 +1,79 @@
+{
+  "$comment": "上游采集源清单。rate 为人工质量评级（S/A/B），仅 S/A 进入精选。",
+  "updated_at": "2026-12-09",
+  "policy": {
+    "selection": "有明确触发场景、内容自洽、上游仍在维护；宁缺毋滥",
+    "license_handling": "转载保留原始许可证与署名，逐技能写入 SOURCE.md",
+    "cadence": "每日 12:00 同步，有变更才提交"
+  },
+  "upstreams": [
+    {
+      "key": "anthropic",
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "holder": "Anthropic",
+      "stars": 206213,
+      "rate": "S",
+      "why": "官方技能库，文档处理（docx/xlsx/pptx/pdf）为生产级实现",
+      "categories": ["writing", "design", "documents", "meta"]
+    },
+    {
+      "key": "superpowers",
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "branch": "main",
+      "license": "MIT",
+      "holder": "Jesse Vincent",
+      "stars": 335312,
+      "rate": "S",
+      "why": "工程流程技能最扎实的一套：调试、TDD、计划、评审形成闭环",
+      "categories": ["programming", "meta"]
+    },
+    {
+      "key": "wshobson",
+      "repo": "wshobson/agents",
+      "url": "https://github.com/wshobson/agents",
+      "branch": "main",
+      "license": "MIT",
+      "holder": "Seth Hobson",
+      "stars": 43376,
+      "rate": "A",
+      "why": "覆盖面最广，语言规范与设计系统类技能质量稳定",
+      "categories": ["programming", "writing", "design"]
+    },
+    {
+      "key": "composio",
+      "repo": "ComposioHQ/awesome-claude-skills",
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "branch": "main",
+      "license": "see repo",
+      "holder": "Composio",
+      "stars": 81312,
+      "rate": "A",
+      "why": "索引型清单，用于发现新技能源，不直接转载内容",
+      "categories": [],
+      "role": "discovery"
+    },
+    {
+      "key": "travisvn",
+      "repo": "travisvn/awesome-claude-skills",
+      "url": "https://github.com/travisvn/awesome-claude-skills",
+      "branch": "main",
+      "license": "see repo",
+      "holder": "Travis VN",
+      "stars": 16047,
+      "rate": "B",
+      "why": "索引型清单，更新频率较低，仅作补充发现渠道",
+      "categories": [],
+      "role": "discovery"
+    }
+  ],
+  "rejected": [
+    {
+      "repo": "davila7/claude-code-templates",
+      "reason": "仓库体积 330MB+，模板类内容重复度高，不满足精中选精"
+    }
+  ]
+}

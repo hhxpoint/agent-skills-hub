@@ -1,0 +1,12 @@
+{
+  "slug": "pdf",
+  "category": "documents",
+  "note": "PDF 读取、拆分合并与表单处理",
+  "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill.",
+  "origin_repo": "anthropics/skills",
+  "origin_url": "https://github.com/anthropics/skills/tree/main/skills/pdf",
+  "license": "Apache-2.0",
+  "holder": "Anthropic",
+  "path": "skills/pdf",
+  "digest": "c832d2decb78baab5e43b81e9a45b94c9bdb6cf1891d90069371f3476692cede"
+}

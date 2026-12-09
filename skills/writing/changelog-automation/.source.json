@@ -1,0 +1,12 @@
+{
+  "slug": "changelog-automation",
+  "category": "writing",
+  "note": "从提交记录自动生成结构化 CHANGELOG",
+  "description": "Automate changelog generation from commits, PRs, and releases following Keep a Changelog format. Use when setting up release workflows, generating release notes, or standardizing commit conventions.",
+  "origin_repo": "wshobson/agents",
+  "origin_url": "https://github.com/wshobson/agents/tree/main/plugins/documentation-generation/skills/changelog-automation",
+  "license": "MIT",
+  "holder": "Seth Hobson",
+  "path": "plugins/documentation-generation/skills/changelog-automation",
+  "digest": "7daa6469cfb4d3a046cea60f5f7bfaf77e36af7de1ed42e2126859ed14848d46"
+}

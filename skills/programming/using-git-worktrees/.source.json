@@ -1,0 +1,12 @@
+{
+  "slug": "using-git-worktrees",
+  "category": "programming",
+  "note": "用 git worktree 并行开发，隔离工作区",
+  "description": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback",
+  "origin_repo": "obra/superpowers",
+  "origin_url": "https://github.com/obra/superpowers/tree/main/skills/using-git-worktrees",
+  "license": "MIT",
+  "holder": "Jesse Vincent",
+  "path": "skills/using-git-worktrees",
+  "digest": "48c8a1040e378e0cb7208107294e3afa9067b9370c3f33b49a443eb6b7528b0d"
+}

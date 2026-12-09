@@ -1,0 +1,12 @@
+{
+  "slug": "web-artifacts-builder",
+  "category": "design",
+  "note": "构建可交互的 Web 单页产物",
+  "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state management, routing, or shadcn/ui components - not for simple single-file HTML/JSX artifacts.",
+  "origin_repo": "anthropics/skills",
+  "origin_url": "https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder",
+  "license": "Apache-2.0",
+  "holder": "Anthropic",
+  "path": "skills/web-artifacts-builder",
+  "digest": "e75c5d935e26ea5cccb16da071acd751d8f088f9b38f2db8985851cb9bf26684"
+}

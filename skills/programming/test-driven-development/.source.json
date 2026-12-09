@@ -1,0 +1,12 @@
+{
+  "slug": "test-driven-development",
+  "category": "programming",
+  "note": "红-绿-重构的 TDD 落地流程，强制先写失败测试",
+  "description": "Use when implementing any feature or bugfix, before writing implementation code",
+  "origin_repo": "obra/superpowers",
+  "origin_url": "https://github.com/obra/superpowers/tree/main/skills/test-driven-development",
+  "license": "MIT",
+  "holder": "Jesse Vincent",
+  "path": "skills/test-driven-development",
+  "digest": "3cfe4ebb6fa7288f668d87880d279c8e48f7a92b63415e296857060f5ce22e05"
+}

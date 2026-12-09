@@ -1,0 +1,12 @@
+{
+  "slug": "webapp-testing",
+  "category": "meta",
+  "note": "Web 应用端到端测试与截图验证",
+  "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.",
+  "origin_repo": "anthropics/skills",
+  "origin_url": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
+  "license": "Apache-2.0",
+  "holder": "Anthropic",
+  "path": "skills/webapp-testing",
+  "digest": "2429aa9433d8b98ae34d4c531dd93938d0074651650573aaee8bf1e0cae32800"
+}

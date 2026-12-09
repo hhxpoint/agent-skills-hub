@@ -1,0 +1,12 @@
+{
+  "slug": "python-project-structure",
+  "category": "programming",
+  "note": "Python 项目目录分层与模块边界规范",
+  "description": "Python project organization, module architecture, and public API design. Use when setting up new projects, organizing modules, defining public interfaces with __all__, or planning directory layouts.",
+  "origin_repo": "wshobson/agents",
+  "origin_url": "https://github.com/wshobson/agents/tree/main/plugins/python-development/skills/python-project-structure",
+  "license": "MIT",
+  "holder": "Seth Hobson",
+  "path": "plugins/python-development/skills/python-project-structure",
+  "digest": "2f4f560964af8ecad4d54666c044baa54671d0abd1136c848b539befe24db170"
+}

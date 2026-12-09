@@ -1,0 +1,12 @@
+{
+  "slug": "verification-before-completion",
+  "category": "programming",
+  "note": "交付前验证：没有实跑过就不算完成",
+  "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always",
+  "origin_repo": "obra/superpowers",
+  "origin_url": "https://github.com/obra/superpowers/tree/main/skills/verification-before-completion",
+  "license": "MIT",
+  "holder": "Jesse Vincent",
+  "path": "skills/verification-before-completion",
+  "digest": "b529822bdac4b197b180fe12225cff86b930b65910435103c10622df7f041651"
+}

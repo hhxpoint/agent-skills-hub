@@ -1,0 +1,12 @@
+{
+  "slug": "visual-design-foundations",
+  "category": "design",
+  "note": "视觉设计基础：栅格、留白、层级、字体",
+  "description": "Apply typography, color theory, spacing systems, and iconography principles to create cohesive visual designs. Use when establishing design tokens, building style guides, or improving visual hierarchy and consistency.",
+  "origin_repo": "wshobson/agents",
+  "origin_url": "https://github.com/wshobson/agents/tree/main/plugins/ui-design/skills/visual-design-foundations",
+  "license": "MIT",
+  "holder": "Seth Hobson",
+  "path": "plugins/ui-design/skills/visual-design-foundations",
+  "digest": "8e1162a6b9813c1621776118825816f53d292e7abd106699a73be5da48aa91f9"
+}

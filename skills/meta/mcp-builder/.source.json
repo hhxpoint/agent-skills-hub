@@ -1,0 +1,12 @@
+{
+  "slug": "mcp-builder",
+  "category": "meta",
+  "note": "构建 MCP Server，把能力接入 Agent",
+  "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
+  "origin_repo": "anthropics/skills",
+  "origin_url": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder",
+  "license": "Apache-2.0",
+  "holder": "Anthropic",
+  "path": "skills/mcp-builder",
+  "digest": "3e75ee288b7df753d7342f3a4e3db82160e2b9751b6f10c99c2cf6f143894df6"
+}

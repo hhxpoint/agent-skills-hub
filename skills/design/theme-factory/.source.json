@@ -1,0 +1,12 @@
+{
+  "slug": "theme-factory",
+  "category": "design",
+  "note": "主题与配色体系工厂，统一视觉语言",
+  "description": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact that has been creating, or can generate a new theme on-the-fly.",
+  "origin_repo": "anthropics/skills",
+  "origin_url": "https://github.com/anthropics/skills/tree/main/skills/theme-factory",
+  "license": "Apache-2.0",
+  "holder": "Anthropic",
+  "path": "skills/theme-factory",
+  "digest": "973d0151c48f1393ee1eca5af90599fb67604c05c50e72d00054cacc5220eac0"
+}

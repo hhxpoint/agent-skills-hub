@@ -1,0 +1,35 @@
+name: daily-sync
+
+on:
+  schedule:
+    # 每天 UTC 04:00 = 北京时间 12:00
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Sync upstream skills
+        run: python scripts/sync.py
+
+      - name: Commit if changed
+        run: |
+          git config user.name "skills-hub-bot"
+          git config user.email "bot@users.noreply.github.com"
+          if [ -n "$(git status --porcelain)" ]; then
+            git add -A
+            git commit -m "chore(sync): 每日同步 $(date -u +'%Y-%m-%d')"
+            git push
+          else
+            echo "上游无变更"
+          fi

@@ -1,0 +1,12 @@
+{
+  "slug": "frontend-design",
+  "category": "design",
+  "note": "高质感前端界面设计，避开通用 AI 审美",
+  "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+  "origin_repo": "anthropics/skills",
+  "origin_url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+  "license": "Apache-2.0",
+  "holder": "Anthropic",
+  "path": "skills/frontend-design",
+  "digest": "89496d5dd00f4810205f351759594fc2742bf8eea85a2f2b2d1de59f4bd91576"
+}

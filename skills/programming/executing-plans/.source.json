@@ -1,0 +1,12 @@
+{
+  "slug": "executing-plans",
+  "category": "programming",
+  "note": "按计划逐项执行并回写进度的执行纪律",
+  "description": "Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available",
+  "origin_repo": "obra/superpowers",
+  "origin_url": "https://github.com/obra/superpowers/tree/main/skills/executing-plans",
+  "license": "MIT",
+  "holder": "Jesse Vincent",
+  "path": "skills/executing-plans",
+  "digest": "8edae62420e35015a9bbaf87f0aef28cff90e300381b514deb8f4b7f5e40cf90"
+}

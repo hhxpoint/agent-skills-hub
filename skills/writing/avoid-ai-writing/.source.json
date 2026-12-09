@@ -1,0 +1,12 @@
+{
+  "slug": "avoid-ai-writing",
+  "category": "writing",
+  "note": "去除 AI 腔：句式、用词、节奏的反模式清单",
+  "description": "Audit and rewrite prose so it stops reading as machine-generated. Use this skill when asked to remove AI-isms, clean up AI writing, edit a draft for AI tells, audit a README, changelog, release note, PR description, or blog post for machine-sounding prose, or make text sound less like AI. Supports a detect-only mode, a rewrite mode, and an edit-in-place mode, with optional voice and context profiles.",
+  "origin_repo": "wshobson/agents",
+  "origin_url": "https://github.com/wshobson/agents/tree/main/plugins/avoid-ai-writing/skills/avoid-ai-writing",
+  "license": "MIT",
+  "holder": "Seth Hobson",
+  "path": "plugins/avoid-ai-writing/skills/avoid-ai-writing",
+  "digest": "350775c75654b9b967d6f4ae38756889ab47200cc8d98f395ce17e4e20622793"
+}

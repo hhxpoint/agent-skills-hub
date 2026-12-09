@@ -1,0 +1,12 @@
+{
+  "slug": "writing-skills",
+  "category": "meta",
+  "note": "Skill 写作规范：触发条件、结构、验收",
+  "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment",
+  "origin_repo": "obra/superpowers",
+  "origin_url": "https://github.com/obra/superpowers/tree/main/skills/writing-skills",
+  "license": "MIT",
+  "holder": "Jesse Vincent",
+  "path": "skills/writing-skills",
+  "digest": "b27207e4188bb7942fbe26c0740c3c34dffb2e1812d9b519687f69150cb11bf6"
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "brainstorming",
+  "category": "meta",
+  "note": "动手前先发散收敛需求，避免返工",
+  "description": "You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation).",
+  "origin_repo": "obra/superpowers",
+  "origin_url": "https://github.com/obra/superpowers/tree/main/skills/brainstorming",
+  "license": "MIT",
+  "holder": "Jesse Vincent",
+  "path": "skills/brainstorming",
+  "digest": "88543f66b35238dde3c65b80a7389c84d54e0398b3b0717f1885413adfd89cf5"
+}

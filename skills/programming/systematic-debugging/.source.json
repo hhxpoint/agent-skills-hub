@@ -1,0 +1,12 @@
+{
+  "slug": "systematic-debugging",
+  "category": "programming",
+  "note": "遇到 bug / 测试失败时的系统化定位流程，先取证再改码",
+  "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+  "origin_repo": "obra/superpowers",
+  "origin_url": "https://github.com/obra/superpowers/tree/main/skills/systematic-debugging",
+  "license": "MIT",
+  "holder": "Jesse Vincent",
+  "path": "skills/systematic-debugging",
+  "digest": "b7b6e98c3bffe371893bdb69845ec61124a65b6a96313dc8d6a2bce4437b13eb"
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "nodejs-backend-patterns",
+  "category": "programming",
+  "note": "Node.js 后端分层与常见架构模式",
+  "description": "Build production-ready Node.js backend services with Express/Fastify, implementing middleware patterns, error handling, authentication, database integration, and API design best practices. Use when creating Node.js servers, REST APIs, GraphQL backends, or microservices architectures.",
+  "origin_repo": "wshobson/agents",
+  "origin_url": "https://github.com/wshobson/agents/tree/main/plugins/javascript-typescript/skills/nodejs-backend-patterns",
+  "license": "MIT",
+  "holder": "Seth Hobson",
+  "path": "plugins/javascript-typescript/skills/nodejs-backend-patterns",
+  "digest": "9b7ec3873be05d2723f7d473e22f73dd3b90680d0a6081d11e55e863c97f77d1"
+}

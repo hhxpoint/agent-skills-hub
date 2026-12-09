@@ -1,0 +1,44 @@
+# CHANGELOG
+
+每日同步记录，倒序排列。
+
+## 2026-12-09 23:31
+
+技能总数：40
+
+**新增**
+- `obra/superpowers/skills/systematic-debugging`
+- `obra/superpowers/skills/test-driven-development`
+- `obra/superpowers/skills/writing-plans`
+- `obra/superpowers/skills/executing-plans`
+- `obra/superpowers/skills/requesting-code-review`
+- `obra/superpowers/skills/verification-before-completion`
+- `obra/superpowers/skills/using-git-worktrees`
+- `wshobson/agents/plugins/python-development/skills/python-project-structure`
+- `wshobson/agents/plugins/python-development/skills/python-testing-patterns`
+- `wshobson/agents/plugins/javascript-typescript/skills/typescript-advanced-types`
+- `wshobson/agents/plugins/javascript-typescript/skills/nodejs-backend-patterns`
+- `wshobson/agents/plugins/backend-development/skills/api-design-principles`
+- `anthropics/skills/skills/doc-coauthoring`
+- `anthropics/skills/skills/internal-comms`
+- `wshobson/agents/plugins/avoid-ai-writing/skills/avoid-ai-writing`
+- `wshobson/agents/plugins/documentation-generation/skills/architecture-decision-records`
+- `wshobson/agents/plugins/documentation-generation/skills/changelog-automation`
+- `anthropics/skills/skills/canvas-design`
+- `anthropics/skills/skills/algorithmic-art`
+- `anthropics/skills/skills/theme-factory`
+- `anthropics/skills/skills/frontend-design`
+- `anthropics/skills/skills/web-artifacts-builder`
+- `wshobson/agents/plugins/ui-design/skills/visual-design-foundations`
+- `wshobson/agents/plugins/ui-design/skills/design-system-patterns`
+- `wshobson/agents/plugins/frontend-mobile-development/skills/tailwind-design-system`
+- `anthropics/skills/skills/docx`
+- `anthropics/skills/skills/xlsx`
+- `anthropics/skills/skills/pptx`
+- `anthropics/skills/skills/pdf`
+- `anthropics/skills/skills/skill-creator`
+- `anthropics/skills/skills/mcp-builder`
+- `anthropics/skills/skills/webapp-testing`
+- `obra/superpowers/skills/writing-skills`
+- `obra/superpowers/skills/brainstorming`
+

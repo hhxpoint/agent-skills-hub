@@ -1,0 +1,12 @@
+{
+  "slug": "typescript-advanced-types",
+  "category": "programming",
+  "note": "TypeScript 高级类型：泛型、条件类型、类型体操",
+  "description": "Master TypeScript's advanced type system including generics, conditional types, mapped types, template literals, and utility types for building type-safe applications. Use when implementing complex type logic, creating reusable type utilities, or ensuring compile-time type safety in TypeScript projects.",
+  "origin_repo": "wshobson/agents",
+  "origin_url": "https://github.com/wshobson/agents/tree/main/plugins/javascript-typescript/skills/typescript-advanced-types",
+  "license": "MIT",
+  "holder": "Seth Hobson",
+  "path": "plugins/javascript-typescript/skills/typescript-advanced-types",
+  "digest": "165a11fbeab1e5ae16ee50570394848382d4295f8c58c80895be7d3e4f878055"
+}

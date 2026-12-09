@@ -1,0 +1,12 @@
+{
+  "slug": "api-design-principles",
+  "category": "programming",
+  "note": "REST/HTTP API 设计原则与一致性约定",
+  "description": "Master REST and GraphQL API design principles to build intuitive, scalable, and maintainable APIs that delight developers. Use when designing new APIs, reviewing API specifications, or establishing API design standards.",
+  "origin_repo": "wshobson/agents",
+  "origin_url": "https://github.com/wshobson/agents/tree/main/plugins/backend-development/skills/api-design-principles",
+  "license": "MIT",
+  "holder": "Seth Hobson",
+  "path": "plugins/backend-development/skills/api-design-principles",
+  "digest": "8a610992508661b25dfc6c3000c5fec34242b5c4b1bf38d700e6f33119ebfdb6"
+}

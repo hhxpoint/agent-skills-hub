@@ -1,0 +1,12 @@
+{
+  "slug": "requesting-code-review",
+  "category": "programming",
+  "note": "发起代码评审前必须准备的材料与自检清单",
+  "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements",
+  "origin_repo": "obra/superpowers",
+  "origin_url": "https://github.com/obra/superpowers/tree/main/skills/requesting-code-review",
+  "license": "MIT",
+  "holder": "Jesse Vincent",
+  "path": "skills/requesting-code-review",
+  "digest": "b095ac8c980339436b41de9989328f3f288f2e2a70452df28452bbeb6531d604"
+}

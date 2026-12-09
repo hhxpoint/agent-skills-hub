@@ -1,0 +1,12 @@
+{
+  "slug": "design-system-patterns",
+  "category": "design",
+  "note": "设计系统：token、组件、状态规范",
+  "description": "Build scalable design systems with design tokens, theming infrastructure, and component architecture patterns. Use when creating design tokens, implementing theme switching, building component libraries, or establishing design system foundations.",
+  "origin_repo": "wshobson/agents",
+  "origin_url": "https://github.com/wshobson/agents/tree/main/plugins/ui-design/skills/design-system-patterns",
+  "license": "MIT",
+  "holder": "Seth Hobson",
+  "path": "plugins/ui-design/skills/design-system-patterns",
+  "digest": "65e426e7cd9628557e1591f1e829a86e40dd9c2b81940e69df31ec3501780c09"
+}
