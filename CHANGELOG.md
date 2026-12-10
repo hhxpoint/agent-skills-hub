@@ -2,6 +2,39 @@
 
 每日同步记录，倒序排列。
 
+## 2026-12-10 19:02
+
+技能总数：40
+
+**更新**
+- `obra/superpowers/skills/systematic-debugging`
+- `obra/superpowers/skills/executing-plans`
+- `obra/superpowers/skills/requesting-code-review`
+- `wshobson/agents/plugins/python-development/skills/python-testing-patterns`
+- `wshobson/agents/plugins/javascript-typescript/skills/typescript-advanced-types`
+- `wshobson/agents/plugins/javascript-typescript/skills/nodejs-backend-patterns`
+- `wshobson/agents/plugins/backend-development/skills/api-design-principles`
+- `anthropics/skills/skills/internal-comms`
+- `wshobson/agents/plugins/avoid-ai-writing/skills/avoid-ai-writing`
+- `wshobson/agents/plugins/documentation-generation/skills/architecture-decision-records`
+- `wshobson/agents/plugins/documentation-generation/skills/changelog-automation`
+- `anthropics/skills/skills/canvas-design`
+- `anthropics/skills/skills/algorithmic-art`
+- `anthropics/skills/skills/theme-factory`
+- `anthropics/skills/skills/web-artifacts-builder`
+- `wshobson/agents/plugins/ui-design/skills/visual-design-foundations`
+- `wshobson/agents/plugins/ui-design/skills/design-system-patterns`
+- `wshobson/agents/plugins/frontend-mobile-development/skills/tailwind-design-system`
+- `anthropics/skills/skills/docx`
+- `anthropics/skills/skills/xlsx`
+- `anthropics/skills/skills/pptx`
+- `anthropics/skills/skills/pdf`
+- `anthropics/skills/skills/skill-creator`
+- `anthropics/skills/skills/mcp-builder`
+- `anthropics/skills/skills/webapp-testing`
+- `obra/superpowers/skills/writing-skills`
+- `obra/superpowers/skills/brainstorming`
+
 ## 2026-12-10 12:07
 
 - 上游无变更，技能总数 40
