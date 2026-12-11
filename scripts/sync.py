@@ -289,8 +289,11 @@ def extract(tar_path: Path) -> Path:
 
 def tree_digest(path: Path) -> str:
     h = hashlib.sha256()
-    for f in sorted(p for p in path.rglob("*") if p.is_file()):
-        h.update(str(f.relative_to(path)).encode("utf-8"))
+    def _key(p: Path) -> str:
+        return str(p.relative_to(path)).replace("\\", "/")
+
+    for f in sorted((p for p in path.rglob("*") if p.is_file()), key=_key):
+        h.update(_key(f).encode("utf-8"))
         h.update(f.read_bytes())
     return h.hexdigest()
 
@@ -558,8 +561,9 @@ def main() -> int:
 本目录内容转载自上述仓库，遵循其原始许可证；如需修改请以原始仓库为准。
 """,
             encoding="utf-8",
+            newline="\n",
         )
-        (dst / ".source.json").write_text(json.dumps(rec, ensure_ascii=False, indent=2), encoding="utf-8")
+        (dst / ".source.json").write_text(json.dumps(rec, ensure_ascii=False, indent=2), encoding="utf-8", newline="\n")
 
     for rel in set(old_skills) - set(new_skills):
         removed.append(f"{old_skills[rel].get('source', '?')}/{old_skills[rel].get('path', '?')}")
@@ -602,16 +606,16 @@ def main() -> int:
     stale = cleanup_stale(expected)
 
     # 5) 写索引
-    CATALOG.write_text(gen_catalog(records), encoding="utf-8")
-    README.write_text(gen_readme(records, stats), encoding="utf-8")
-    CHANGELOG.write_text(gen_changelog(added, updated, removed + stale, total), encoding="utf-8")
+    CATALOG.write_text(gen_catalog(records), encoding="utf-8", newline="\n")
+    README.write_text(gen_readme(records, stats), encoding="utf-8", newline="\n")
+    CHANGELOG.write_text(gen_changelog(added, updated, removed + stale, total), encoding="utf-8", newline="\n")
 
     manifest = {
         "updated_at": datetime.now(timezone.utc).astimezone().isoformat(timespec="seconds"),
         "skills": new_skills,
     }
     (SOURCES_DIR / "manifest.json").write_text(
-        json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8"
+        json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8", newline="\n"
     )
 
     summary = {
