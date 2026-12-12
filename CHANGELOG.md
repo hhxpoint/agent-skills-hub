@@ -2,6 +2,19 @@
 
 每日同步记录，倒序排列。
 
+## 2026-12-12 12:06
+
+技能总数：40
+
+**更新**
+- `obra/superpowers/skills/systematic-debugging`
+- `obra/superpowers/skills/writing-plans`
+- `obra/superpowers/skills/executing-plans`
+- `obra/superpowers/skills/requesting-code-review`
+- `obra/superpowers/skills/using-git-worktrees`
+- `obra/superpowers/skills/writing-skills`
+- `obra/superpowers/skills/brainstorming`
+
 ## 2026-12-11 20:17
 
 - 上游无变更，技能总数 40
