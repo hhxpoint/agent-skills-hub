@@ -4,7 +4,7 @@
 > 每日 12:00 自动从上游顶级技能库同步，持续去劣存优。
 
 [![Skills](https://img.shields.io/badge/skills-40-blue)](CATALOG.md)
-[![Updated](https://img.shields.io/badge/updated-2026-12-12%2019:05-green)](CHANGELOG.md)
+[![Updated](https://img.shields.io/badge/updated-2026-12-13%2018:38-green)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 
 ---
@@ -67,7 +67,7 @@ python scripts/sync.py --check   # 只检查是否有更新
 
 - 技能总数：**40**
 - 上游同步：34 个　│　本仓库原创：6 个
-- 最近同步：2026-12-12 19:05
+- 最近同步：2026-12-13 18:38
 
 ## 许可
 

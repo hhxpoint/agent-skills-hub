@@ -3,7 +3,7 @@
 - 上游仓库：https://github.com/wshobson/agents
 - 原始路径：`plugins/ui-design/skills/visual-design-foundations`
 - 许可证：MIT（版权归 Seth Hobson 所有）
-- 同步时间：2026-12-12 19:05
+- 同步时间：2026-12-13 18:38
 - 内容摘要（SHA256）：`d67024fabaf551829d1e69525a37e82e7e4b835dd377dd56a52eb2d432bec8bc`
 
 本目录内容转载自上述仓库，遵循其原始许可证；如需修改请以原始仓库为准。

@@ -1,243 +1,243 @@
 {
-  "updated_at": "2026-12-12T19:05:38+00:00",
+  "updated_at": "2026-12-13T18:38:05+00:00",
   "skills": {
     "skills/programming/systematic-debugging": {
       "source": "obra/superpowers",
       "path": "skills/systematic-debugging",
       "category": "programming",
       "digest": "7607656cd2e21a80b5557809a13fe8654eab510e3f133a15bd26f864e77d2ded",
-      "synced_at": "2026-12-12T19:05:37+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     },
     "skills/programming/test-driven-development": {
       "source": "obra/superpowers",
       "path": "skills/test-driven-development",
       "category": "programming",
       "digest": "3cfe4ebb6fa7288f668d87880d279c8e48f7a92b63415e296857060f5ce22e05",
-      "synced_at": "2026-12-12T19:05:37+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     },
     "skills/programming/writing-plans": {
       "source": "obra/superpowers",
       "path": "skills/writing-plans",
       "category": "programming",
       "digest": "ed0d3fde7557143eed485f258e7099b70894879188e5421c4a14788c2630ef0c",
-      "synced_at": "2026-12-12T19:05:37+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     },
     "skills/programming/executing-plans": {
       "source": "obra/superpowers",
       "path": "skills/executing-plans",
       "category": "programming",
       "digest": "2f10424c277898c5035bb745b075d148be1c2b60ab25f2d52d74733a58cdc89e",
-      "synced_at": "2026-12-12T19:05:37+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     },
     "skills/programming/requesting-code-review": {
       "source": "obra/superpowers",
       "path": "skills/requesting-code-review",
       "category": "programming",
       "digest": "b8811ba8b998fefebfa67ba038dbe7b1e2a21e926f9ff0a667717f37cd831f70",
-      "synced_at": "2026-12-12T19:05:37+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     },
     "skills/programming/verification-before-completion": {
       "source": "obra/superpowers",
       "path": "skills/verification-before-completion",
       "category": "programming",
       "digest": "b529822bdac4b197b180fe12225cff86b930b65910435103c10622df7f041651",
-      "synced_at": "2026-12-12T19:05:37+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     },
     "skills/programming/using-git-worktrees": {
       "source": "obra/superpowers",
       "path": "skills/using-git-worktrees",
       "category": "programming",
       "digest": "989ae03a518b5097e3c5bfeb7b508875dd5b7fc45649a722fbd8b01efdfcbc54",
-      "synced_at": "2026-12-12T19:05:37+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     },
     "skills/programming/python-project-structure": {
       "source": "wshobson/agents",
       "path": "plugins/python-development/skills/python-project-structure",
       "category": "programming",
       "digest": "2f4f560964af8ecad4d54666c044baa54671d0abd1136c848b539befe24db170",
-      "synced_at": "2026-12-12T19:05:37+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     },
     "skills/programming/python-testing-patterns": {
       "source": "wshobson/agents",
       "path": "plugins/python-development/skills/python-testing-patterns",
       "category": "programming",
       "digest": "b7d8601cd204aba78f0b7c576cb53920b06ef3783565fbd7b2ba5a335a178e70",
-      "synced_at": "2026-12-12T19:05:37+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     },
     "skills/programming/typescript-advanced-types": {
       "source": "wshobson/agents",
       "path": "plugins/javascript-typescript/skills/typescript-advanced-types",
       "category": "programming",
       "digest": "cdb885ca76ed5147c025e57a165c17eae923dff5faa9236cf0fe4365394a9a9d",
-      "synced_at": "2026-12-12T19:05:37+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     },
     "skills/programming/nodejs-backend-patterns": {
       "source": "wshobson/agents",
       "path": "plugins/javascript-typescript/skills/nodejs-backend-patterns",
       "category": "programming",
       "digest": "3a63bb31b2ec5ee9a3ba920901c3c8a6a1258343e1daa2ba38ded7ee20d2264d",
-      "synced_at": "2026-12-12T19:05:37+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     },
     "skills/programming/api-design-principles": {
       "source": "wshobson/agents",
       "path": "plugins/backend-development/skills/api-design-principles",
       "category": "programming",
       "digest": "1dd2a1c2eb23b279f26375eb9244860c750fee49cfbe457cc07b3b658e75a475",
-      "synced_at": "2026-12-12T19:05:37+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     },
     "skills/writing/doc-coauthoring": {
       "source": "anthropics/skills",
       "path": "skills/doc-coauthoring",
       "category": "writing",
       "digest": "b964e4c3ffe13f66f76dd7919073e60c7aec622cd8a8363bb36323188100cf8e",
-      "synced_at": "2026-12-12T19:05:37+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     },
     "skills/writing/internal-comms": {
       "source": "anthropics/skills",
       "path": "skills/internal-comms",
       "category": "writing",
       "digest": "1bd16f3a211585bc3acdab080da1e3e642453033ec1120d042b0c33e668403c0",
-      "synced_at": "2026-12-12T19:05:38+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     },
     "skills/writing/avoid-ai-writing": {
       "source": "wshobson/agents",
       "path": "plugins/avoid-ai-writing/skills/avoid-ai-writing",
       "category": "writing",
       "digest": "10af39c3940901a49f3db48304630f794a9ae799f8013322bb93fc15387e29fe",
-      "synced_at": "2026-12-12T19:05:38+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     },
     "skills/writing/architecture-decision-records": {
       "source": "wshobson/agents",
       "path": "plugins/documentation-generation/skills/architecture-decision-records",
       "category": "writing",
       "digest": "b51ecdf90af9e9c3ad813575b3d32e26c9c6099c51bebcdf3030ff5075c61688",
-      "synced_at": "2026-12-12T19:05:38+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     },
     "skills/writing/changelog-automation": {
       "source": "wshobson/agents",
       "path": "plugins/documentation-generation/skills/changelog-automation",
       "category": "writing",
       "digest": "89ad9440bddcdf75e19c70d6e6bb7672468ccea8a01043709f94784e26d711f3",
-      "synced_at": "2026-12-12T19:05:38+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     },
     "skills/design/canvas-design": {
       "source": "anthropics/skills",
       "path": "skills/canvas-design",
       "category": "design",
       "digest": "1f0341e58d0b1cfcd6b1bb86219ed6702027e6356aec952e6240b7bc85a1fe73",
-      "synced_at": "2026-12-12T19:05:38+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     },
     "skills/design/algorithmic-art": {
       "source": "anthropics/skills",
       "path": "skills/algorithmic-art",
       "category": "design",
       "digest": "b2ca295de7f9c86c444f1fa21239e22e0eb7013ced1c652169b9402cc96ff744",
-      "synced_at": "2026-12-12T19:05:38+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     },
     "skills/design/theme-factory": {
       "source": "anthropics/skills",
       "path": "skills/theme-factory",
       "category": "design",
       "digest": "598ddfa9784ae2a8c55be5dbb047b98564d875dea6f4669168a87ae1ea1a4ed3",
-      "synced_at": "2026-12-12T19:05:38+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     },
     "skills/design/frontend-design": {
       "source": "anthropics/skills",
       "path": "skills/frontend-design",
       "category": "design",
       "digest": "89496d5dd00f4810205f351759594fc2742bf8eea85a2f2b2d1de59f4bd91576",
-      "synced_at": "2026-12-12T19:05:38+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     },
     "skills/design/web-artifacts-builder": {
       "source": "anthropics/skills",
       "path": "skills/web-artifacts-builder",
       "category": "design",
       "digest": "4e532be18d3769b8e5249c0158c6f365f81f93be48f1b69cb5170231615836c7",
-      "synced_at": "2026-12-12T19:05:38+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     },
     "skills/design/visual-design-foundations": {
       "source": "wshobson/agents",
       "path": "plugins/ui-design/skills/visual-design-foundations",
       "category": "design",
       "digest": "d67024fabaf551829d1e69525a37e82e7e4b835dd377dd56a52eb2d432bec8bc",
-      "synced_at": "2026-12-12T19:05:38+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     },
     "skills/design/design-system-patterns": {
       "source": "wshobson/agents",
       "path": "plugins/ui-design/skills/design-system-patterns",
       "category": "design",
       "digest": "be3e19c5ddff019b219203b70f1de8900e89e948decd84bd654a23b76236f8a0",
-      "synced_at": "2026-12-12T19:05:38+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     },
     "skills/design/tailwind-design-system": {
       "source": "wshobson/agents",
       "path": "plugins/frontend-mobile-development/skills/tailwind-design-system",
       "category": "design",
       "digest": "9799760f7ec8b10b4cc88840aa09c941ac26f70e81b33eee834527b799b07048",
-      "synced_at": "2026-12-12T19:05:38+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     },
     "skills/documents/docx": {
       "source": "anthropics/skills",
       "path": "skills/docx",
       "category": "documents",
       "digest": "9c9b45fea97b9f094465ee03ce3c5ac2fd1d82aa319edbdc57bfd639e1dd3a06",
-      "synced_at": "2026-12-12T19:05:38+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     },
     "skills/documents/xlsx": {
       "source": "anthropics/skills",
       "path": "skills/xlsx",
       "category": "documents",
       "digest": "e63cb12c78d73d0962941e9a912c9e75a5a90ca3250b7ab4a6cb8ed839017118",
-      "synced_at": "2026-12-12T19:05:38+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     },
     "skills/documents/pptx": {
       "source": "anthropics/skills",
       "path": "skills/pptx",
       "category": "documents",
       "digest": "a1566e9e5a4e4189796a48311d88648dc2c197b8ab0754f35e578660286c8bf9",
-      "synced_at": "2026-12-12T19:05:38+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     },
     "skills/documents/pdf": {
       "source": "anthropics/skills",
       "path": "skills/pdf",
       "category": "documents",
       "digest": "497a959da9488ad7e05ca032c4c36db183cde6548c9c0014d87137827d30f2e5",
-      "synced_at": "2026-12-12T19:05:38+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     },
     "skills/meta/skill-creator": {
       "source": "anthropics/skills",
       "path": "skills/skill-creator",
       "category": "meta",
       "digest": "b2bfe91d69ca99994c0566baede889e7d2b9bb8791c6b6106c5d387392f717f6",
-      "synced_at": "2026-12-12T19:05:38+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     },
     "skills/meta/mcp-builder": {
       "source": "anthropics/skills",
       "path": "skills/mcp-builder",
       "category": "meta",
       "digest": "49a831f7e8273d623be25d8fffdd1401e096961319feda8800808c0d78acbfd1",
-      "synced_at": "2026-12-12T19:05:38+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     },
     "skills/meta/webapp-testing": {
       "source": "anthropics/skills",
       "path": "skills/webapp-testing",
       "category": "meta",
       "digest": "8320d78c856340fa2f09a3ffb79b91de9427945abc18d36b6d7e9204120dad0a",
-      "synced_at": "2026-12-12T19:05:38+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     },
     "skills/meta/writing-skills": {
       "source": "obra/superpowers",
       "path": "skills/writing-skills",
       "category": "meta",
       "digest": "7b3ba88d18e33c5644d887f1a0cae5bb3c1b994b15921dfa75176d6d2314f126",
-      "synced_at": "2026-12-12T19:05:38+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     },
     "skills/meta/brainstorming": {
       "source": "obra/superpowers",
       "path": "skills/brainstorming",
       "category": "meta",
       "digest": "3c4e48cadc40834bf83c630c76c1659bd958eda281f620b4337ee43b6f620a57",
-      "synced_at": "2026-12-12T19:05:38+00:00"
+      "synced_at": "2026-12-13T18:38:05+00:00"
     }
   }
 }
