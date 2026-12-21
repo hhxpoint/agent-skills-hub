@@ -3,7 +3,7 @@
 - 上游仓库：https://github.com/obra/superpowers
 - 原始路径：`skills/using-git-worktrees`
 - 许可证：MIT（版权归 Jesse Vincent 所有）
-- 同步时间：2026-12-20 09:49
+- 同步时间：2026-12-21 11:20
 - 内容摘要（SHA256）：`989ae03a518b5097e3c5bfeb7b508875dd5b7fc45649a722fbd8b01efdfcbc54`
 
 本目录内容转载自上述仓库，遵循其原始许可证；如需修改请以原始仓库为准。
