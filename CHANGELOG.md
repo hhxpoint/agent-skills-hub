@@ -2,6 +2,14 @@
 
 每日同步记录，倒序排列。
 
+## 2026-12-24 11:03
+
+技能总数：40
+
+**更新**
+- `wshobson/agents/plugins/javascript-typescript/skills/typescript-advanced-types`
+- `wshobson/agents/plugins/javascript-typescript/skills/nodejs-backend-patterns`
+
 ## 2026-12-23 11:03
 
 - 上游无变更，技能总数 40
