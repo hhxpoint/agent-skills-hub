@@ -2,6 +2,13 @@
 
 每日同步记录，倒序排列。
 
+## 2026-12-25 11:14
+
+技能总数：40
+
+**更新**
+- `wshobson/agents/plugins/python-development/skills/python-project-structure`
+
 ## 2026-12-24 11:03
 
 技能总数：40
